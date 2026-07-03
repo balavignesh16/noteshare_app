@@ -1,16 +1,17 @@
-# noteshare_app
+# NoteShare App
 
-A new Flutter project.
+A cross-platform mobile application built with Flutter and Firebase that allows users to seamlessly create, share, and collaborate on notes.
+
+## Features
+- **Cross-Platform**: Available for both Android and iOS.
+- **Cloud Sync**: Real-time note synchronization using Firebase.
+- **Secure**: User authentication and secure data storage.
+
+## Tech Stack
+- Flutter / Dart
+- Firebase (Auth, Firestore, Storage)
 
 ## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Ensure you have the Flutter SDK installed.
+2. Clone the repository and run `flutter pub get`.
+3. Connect an emulator or physical device and run `flutter run`.
